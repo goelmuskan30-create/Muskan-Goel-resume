@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Muskan Goel</title>
+
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      color: #2c2c2c;
+    }
+
+    /* ── NAV ── */
+    nav {
+      background-color: #4a235a;
+      padding: 14px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    nav ul li a {
+      color: #e8d5f0;
+      text-decoration: none;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+    }
+
+    nav ul li a:hover {
+      color: white;
+      text-decoration: underline;
+    }
+
+    /* ── HEADER / INTRO ── */
+    #intro {
+      background-color: #4a235a;
+      color: white;
+      text-align: center;
+      padding: 50px 20px 40px;
+    }
+
+    
+    #intro img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+      display: block;
+      margin: 0 auto 20px;
+    }
+
+    #intro h1 {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+      font-family: Georgia, serif;
+    }
+
+    #intro p.tagline {
+      color: #d8b8e8;
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    /* ── MAIN WRAPPER ── */
+    .wrapper {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* ── SECTION STYLES ── */
+    .section {
+      margin-bottom: 48px;
+    }
+
+    .section h2 {
+      font-size: 1.4rem;
+      color: #4a235a;
+      border-bottom: 2px solid #c49ad8;
+      padding-bottom: 6px;
+      margin-bottom: 20px;
+      font-family: Georgia, serif;
+    }
+
+    .section p {
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: #444;
+    }
+
+    /* ── ACADEMICS ── */
+    .edu-item {
+      margin-bottom: 20px;
+    }
+
+    .edu-item h3 {
+      font-size: 1rem;
+      color: #2c2c2c;
+      margin-bottom: 4px;
+    }
+
+    .edu-item p {
+      font-size: 0.88rem;
+      color: #666;
+      margin: 2px 0;
+    }
+
+    .edu-item .grade {
+      color: #4a235a;
+      font-weight: bold;
+      font-size: 0.88rem;
+    }
+
+    /* ── ACHIEVEMENTS ── */
+    .achievements ul {
+      padding-left: 20px;
+    }
+
+    .achievements ul li {
+      margin-bottom: 14px;
+      font-size: 0.93rem;
+      color: #444;
+      line-height: 1.7;
+    }
+
+    .achievements ul li strong {
+      color: #2c2c2c;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    /* ── SKILLS ── */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      list-style: none;
+      padding: 0;
+    }
+
+    .skills-list li {
+      background-color: #4a235a;
+      color: white;
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-size: 0.88rem;
+    }
+
+    /* ── CONTACT ── */
+    .contact-info p {
+      font-size: 0.93rem;
+      color: #444;
+      margin-bottom: 10px;
+      line-height: 1.7;
+    }
+
+    .contact-info a {
+      color: #4a235a;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 18px;
+      font-size: 0.8rem;
+      color: #aaa;
+      border-top: 1px solid #ddd;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#academics">Academics</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header with photo -->
+  <div id="intro">
+    
+    <img
+      src="mg professional pic.jpeg"
+      alt="Muskan Goel"
+      onerror="this.src='https://ui-avatars.com/api/?name=Muskan+Goel&size=140&background=7b3f9e&color=fff&rounded=true'"
+    />
+    <h1>Muskan Goel</h1>
+    <p class="tagline">BCom Hons DU · BBA Digital Business &amp; Entrepreneurship IIM BANGLORE </p>
+  </div>
+
+  <!-- Main Content -->
+  <div class="wrapper">
+
+    <!-- Profile -->
+    <div class="section" id="profile">
+      <h2>Profile</h2>
+      <p>
+        I am Muskan Goel, a second-year BCom Hons student at Mata Sundri College, University of Delhi, and also pursuing BBA in Digital Business and Entrepreneurship from IIM Bangalore. I am passionate about business, entrepreneurship, and design thinking. I enjoy participating in case competitions and working on real-world problems that require creative and analytical thinking.
+      </p>
+      <br>
+      <p>
+        I have strong communication and leadership skills, and I am fluent in both English and Hindi. I am driven by a desire to grow continuously and contribute to dynamic, innovation-led environments. My experience with NGO work, case competitions, and certifications reflects my commitment to learning beyond the classroom.
+      </p>
+    </div>
+
+    <!-- Academics -->
+    <div class="section" id="academics">
+      <h2>Academics</h2>
+
+      <div class="edu-item">
+        <h3>BBA — Digital Business and Entrepreneurship</h3>
+        <p>Indian Institute of Management, Bangalore</p>
+        <p>Status: Pursuing</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Bachelor of Commerce (Hons)</h3>
+        <p>Mata Sundri College, University of Delhi</p>
+        <p>Status: 2nd Year — Pursuing</p>
+        <p class="grade">CGPA: 8.0</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Higher Secondary Education — Class 12th</h3>
+        <p>Hans Raj Model School, Delhi</p>
+        <p>Commerce with Maths · Affiliated to CBSE</p>
+        <p class="grade">Score: 90%</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Secondary Education — Class 10th</h3>
+        <p>Hans Raj Model School, Delhi</p>
+      </div>
+
+    </div>
+
+    <!-- Achievements -->
+    <div class="section achievements" id="achievements">
+      <h2>Achievements</h2>
+      <ul>
+
+        <li>
+          <strong>Case Competition Finalist</strong>
+          Actively participated in multiple case competitions and reached the finals in two of them, demonstrating strong analytical and problem-solving skills.
+        </li>
+
+        <li>
+          <strong>Generative AI Certification — Internshala</strong>
+          Completed a certified course on Generative AI, gaining practical knowledge of modern AI tools and their real-world applications.
+        </li>
+
+        <li>
+          <strong>Volunteer — Vishalakshi Foundation (NGO)</strong>
+          Actively contributed to community outreach and social welfare initiatives as a part of the Vishalakshi Foundation.
+        </li>
+
+        <li>
+          <strong>Academic Excellence — Class 12th</strong>
+          Scored 90% in Class 12th Commerce with Maths under CBSE board from Hans Raj Model School, Delhi.
+        </li>
+
+      </ul>
+    </div>
+
+    <!-- Skills -->
+    <div class="section" id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>Leadership</li>
+        <li>Communication</li>
+        <li>English</li>
+        <li>Hindi</li>
+        <li>MS Office</li>
+        <li>Problem Solving</li>
+        <li>Product Designing</li>
+        <li>Generative AI</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="section" id="contact">
+      <h2>Contact</h2>
+      <div class="contact-info">
+        <p>📧 Email: <a href="mailto:goelmuskan30@gmail.com">goelmuskan30@gmail.com</a></p>
+        <p>📞 Phone: +91-9811376331</p>
+        <p>📍 Address: Delhi, India</p>
+        <p>💼 LinkedIn: <a href="https://www.linkedin.com/in/muskan-goel-2a0900329?utm_source=share_via&utm_content=profile&utm_medium=member_android">Link</a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2026 Muskan Goel &nbsp;·&nbsp; Delhi, India
+  </footer>
+
+</body>
+</html>
